@@ -2,17 +2,6 @@
 
 API et logique serveur du site de classe. L'équipe backend est organisée par domaine fonctionnel.
 
-## 📂 Organisation du dépôt
-
-| Dossier | Rôle |
-| :--- | :--- |
-| **`.github/`** | Configuration GitHub (CODEOWNERS, templates). |
-| **`API/`** | Point d'entrée de l'API, routes et contrôleurs. |
-| **`DATABASE/`** | Persistance des données (Migrations, Models, Procedures, Seeds). |
-| **`DOCS/`** | Documentation, spécifications et Use Cases. |
-| **`SHARED/`** | Code réutilisable (utilitaires, constantes). |
-| **`auth/`** | Authentification, sessions et gestion des rôles. |
-
 ## 🚀 Pour commencer
 
 1. Clonez ce dépôt avec GitHub Desktop.
@@ -25,6 +14,19 @@ API et logique serveur du site de classe. L'équipe backend est organisée par d
 - Prénom Nom
 - Prénom Nom
 - Prénom Nom
+
+## Installation 
+
+- Typescript :  `npm i typescript -g`
+- Initier un projet Typescript : `tsc --init`
+- Express : `npm i express @types/express`
+
+## Liens 
+
+- [Typescript](typescriptlang.org/docs/)
+- [Express](https://expressjs.com/fr/)
+
+
 
 ## 📚 Documentation
 
